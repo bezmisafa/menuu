@@ -22,7 +22,8 @@ button:disabled { cursor:default; }
 .language-switch a[aria-current=page] { color:#141414; background:linear-gradient(135deg,var(--gold-light),var(--gold)); border-color:#dfc17c70; font-weight:700; box-shadow:0 2px 8px #0003; }
 .language-switch a[aria-current=page] .language-code { color:#141414; border-color:#14141425; background:#14141408; }
 .hero-section { max-width:1096px; margin:32px auto; display:flex; align-items:center; justify-content:space-between; gap:30px; padding:24px 40px; border:1px solid var(--line); border-radius:20px; background:linear-gradient(115deg,#1e1e1e,#141414); overflow:hidden; }
-.hero-copy { max-width:500px; }
+.hero-copy { flex:1; min-width:0; text-align:center; }
+.hero-brand { color:var(--gold-light); font:500 clamp(22px,3vw,38px)/1.4 var(--serif); letter-spacing:1.5px; text-wrap:balance; }
 .eyebrow { display:block; color:var(--gold); font:600 11px/1.5 var(--sans); letter-spacing:2.5px; text-transform:uppercase; }
 .hero-heading { margin-top:8px; font:400 clamp(38px,4.5vw,58px)/1.18 var(--serif); letter-spacing:-1px; }
 .hero-subtitle { color:var(--muted); font-size:15px; margin-top:12px; }
