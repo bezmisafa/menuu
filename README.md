@@ -3,7 +3,7 @@
 Türkçe, İngilizce ve Arapça menüler ortak data/menu.json dosyasından yüklenir. Fiyat ve görseller ortaktır.
 
 - Menü: https://bezmisafa.github.io/menuu/
-- Özel yönetim: https://bezmi-safa-ozel-panel-20261126.seasonalvine1.chatgpt.site/admin/
+
 
 Yönetim paneli ayrı bir özel yayında tutulur. Sunucu, yalnızca panel sahibinin ChatGPT hesabına erişim verir. GitHub Pages üzerindeki admin/index.html yalnızca özel giriş adresine yönlendirir; burada yönetim uygulaması sunulmaz.
 
