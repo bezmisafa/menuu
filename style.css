@@ -254,8 +254,18 @@ body {
 }
 
 [hidden] { display: none !important; }
-.language-switch { display: flex; justify-content: center; gap: 24px; padding: 16px; }
-.language-switch a { color: #dcc17e; font: 16px system-ui, sans-serif; }
+/* Language selector: shared by all three menus. */
+.language-toolbar { display:flex; flex-direction:column; align-items:center; gap:12px; padding:22px 20px 24px; background:radial-gradient(ellipse at 50% 0%, #bb963e0d, transparent 75%), #141414; }
+.language-caption { display:inline-flex; align-items:center; gap:8px; color:#c1af86; font:500 14px/1.4 system-ui,sans-serif; letter-spacing:.3px; }
+.language-globe { width:18px; height:18px; color:#bb963e; flex-shrink:0; }
+.language-switch { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); direction:ltr; gap:6px; width:min(100%,440px); padding:6px; border:1px solid #bb963e38; border-radius:18px; background:linear-gradient(145deg,#24221d,#191919); box-shadow:0 6px 24px #0003,inset 0 1px 0 #ffffff05; }
+.language-switch a { display:flex; align-items:center; justify-content:center; gap:8px; min-height:48px; min-width:0; padding:10px 8px; border-radius:12px; border:1px solid transparent; color:#ded8ca; text-decoration:none; font:500 16px/1.3 system-ui,sans-serif; letter-spacing:normal; transition:background .18s ease,color .18s ease,border-color .18s ease; -webkit-tap-highlight-color:transparent; }
+.language-code { display:grid; place-items:center; flex:0 0 26px; height:26px; border-radius:8px; border:1px solid #bb963e35; background:#ffffff04; color:#c4a85f; font:600 12px/1 system-ui,sans-serif; }
+.language-switch a:hover { background:#bb963e12; border-color:#bb963e35; color:#f5e4b7; }
+.language-switch a[aria-current="page"] { background:linear-gradient(135deg,#dfc17c,#bb963e); border-color:#e3c983; color:#241d0c; box-shadow:0 2px 10px #0003,inset 0 1px 0 #ffffff30; font-weight:700; }
+.language-switch a[aria-current="page"] .language-code { color:#392d11; border-color:#57401530; background:#392d1110; }
+.language-switch a:focus-visible { outline-offset:3px; outline-width:2px; }
+@media(max-width:400px) { .language-toolbar { padding-inline:16px; } .language-switch { gap:4px; padding:5px; border-radius:16px; } .language-switch a { gap:6px; padding-inline:5px; font-size:14px; } .language-code { flex-basis:24px; height:24px; } }
 .category-btn { font-size: 14px; min-height: 44px; }
 .item-icon { flex-shrink: 0; margin-right: 0; margin-inline-end: 15px; overflow: hidden; }
 .item-icon img { width: 80px; height: 80px; border-radius: 10px; object-fit: cover; }
